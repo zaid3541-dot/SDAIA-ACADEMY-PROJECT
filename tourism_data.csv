@@ -1,0 +1,16 @@
+origin,tourism_type,nights,spend_sar,satisfaction,eco_awareness,revisit_intention
+Tilal region,Ecotourism,0,250,3,3,3
+Other regions,Ecotourism,3,1500,4,4,4
+Gulf,Ecotourism,5,2500,5,4,4
+Asia,Ecotourism,4,1800,4,5,4
+Europe,Ecotourism,7,3500,5,5,5
+Tilal region,Rural Tourism,1,500,4,3,4
+Other regions,Rural Tourism,4,1800,5,4,5
+Gulf,Rural Tourism,5,2800,4,3,4
+Asia,Rural Tourism,3,1600,4,4,3
+Europe,Rural Tourism,6,3200,5,5,5
+Tilal region,Nature Reserves,1,600,4,4,4
+Other regions,Nature Reserves,3,2000,4,5,4
+Gulf,Nature Reserves,6,3500,5,4,5
+Asia,Nature Reserves,5,2800,5,5,4
+Europe,Nature Reserves,8,4500,5,5,5
